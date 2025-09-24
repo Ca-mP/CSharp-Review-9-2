@@ -1,0 +1,16 @@
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.exe
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.deps.json
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.runtimeconfig.json
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.dll
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\bin\Debug\net7.0-windows\StringHandling.pdb
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.Form1.resources
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.csproj.GenerateResource.cache
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.GeneratedMSBuildEditorConfig.editorconfig
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.AssemblyInfoInputs.cache
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.AssemblyInfo.cs
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.csproj.CoreCompileInputs.cache
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.dll
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\refint\StringHandling.dll
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.pdb
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\StringHandling.genruntimeconfig.cache
+H:\Review Exercises\Review Exercises\ch09\StringHandling\StringHandling\obj\Debug\net7.0-windows\ref\StringHandling.dll
